@@ -31,3 +31,5 @@ console.log(phones);
 // --- დავალება 6 ---
 console.log(phones[0]);
 console.log(phones[4]);
+
+// HW7 completed
